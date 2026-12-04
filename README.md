@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shaikh Ismail Zahid — Personal Portfolio
 
 A premium, recruiter-friendly personal portfolio website for **Shaikh Ismail Zahid**, an aspiring Data Analyst and Data Science Intern.
@@ -186,3 +187,6 @@ In `index.html`, replace the placeholder canonical and `og:url` values with your
 
 This portfolio is provided for personal use by Shaikh Ismail Zahid.  
 Feel free to adapt the structure for your own portfolio.
+=======
+# My-Portfolio
+>>>>>>> 96c34af3fe7719e3d5690107deec1601cd9936d1
