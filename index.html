@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the portfolio of Shaikh Ismail Zahid, a Computer Science and Engineering undergraduate at BAUST interested in Python, Data Analysis, Data Science, and Machine Learning.">
+  <meta name="keywords" content="Shaikh Ismail Zahid, Data Analyst, Data Science Intern, Python, Machine Learning, BAUST, Portfolio">
+  <meta name="author" content="Shaikh Ismail Zahid">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ismail-novo.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shaikh Ismail Zahid | Aspiring Data Analyst & Data Science Intern">
+  <meta property="og:description" content="Computer Science and Engineering undergraduate at BAUST building skills in Python, data analysis, and machine learning. Open to internships.">
+  <meta property="og:url" content="https://ismail-novo.github.io/">
+  <meta property="og:image" content="assets/images/profile.jpg">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shaikh Ismail Zahid | Aspiring Data Analyst & Data Science Intern">
+  <meta name="twitter:description" content="Computer Science and Engineering undergraduate at BAUST building skills in Python, data analysis, and machine learning.">
+
+  <title>Shaikh Ismail Zahid | Aspiring Data Analyst & Data Science Intern</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("portfolio-theme");
+        if (!t) {
+          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shaikh Ismail Zahid",
+    "url": "https://ismail-novo.github.io/",
+    "email": "ismailzahidnovo@gmail.com",
+    "jobTitle": "Aspiring Data Analyst | Data Science Intern",
+    "description": "Computer Science and Engineering undergraduate at Bangladesh Army University of Science and Technology (BAUST) with interest in data analysis, data science, and machine learning.",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Bangladesh Army University of Science and Technology (BAUST)"
+    },
+    "sameAs": [
+      "https://linkedin.com/in/ismail-zahid-532738304",
+      "https://github.com/ismail-novo"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "Bangladesh"
+    },
+    "knowsAbout": ["Python", "Data Analysis", "Machine Learning", "SQL", "NumPy", "Pandas"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo" aria-label="SIZ - Home">SIZ</a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#education" class="nav__link">Education</a></li>
+          <li class="nav__item"><a href="#certifications" class="nav__link">Certifications</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__close" id="nav-close" aria-label="Close menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero__container container">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            Open to Internship
+          </div>
+          <h1 class="hero__title">
+            <span class="hero__name">Shaikh Ismail Zahid</span>
+          </h1>
+          <p class="hero__subtitle">Aspiring Data Analyst | Data Science Intern</p>
+          <p class="hero__tagline">Computer Science &amp; Engineering Undergraduate at BAUST</p>
+          <p class="hero__description">
+            I enjoy learning how data, programming, and analytical thinking can solve real-world problems. I am currently developing my skills in Python, SQL, data analysis, and machine learning.
+          </p>
+          <div class="hero__location">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Bangladesh
+          </div>
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--primary">Explore My Projects</a>
+            <a href="documents/resume.pdf" class="btn btn--secondary" download>Download Resume</a>
+            <a href="#contact" class="btn btn--outline">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero__image-wrapper">
+          <div class="hero__image-frame">
+            <img src="assets/images/profile.jpg" alt="Shaikh Ismail Zahid — profile photo" class="hero__image" width="320" height="320">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">About</span>
+          <h2 class="section__title">About Me</h2>
+        </header>
+        <div class="about__content">
+          <div class="about__text">
+            <p>
+              I am a Computer Science and Engineering undergraduate at Bangladesh Army University of Science and Technology (BAUST), currently in my 3rd year, 2nd semester, with an expected graduation in 2028.
+            </p>
+            <p>
+              My academic journey has given me a solid foundation in programming and problem-solving. I have developed a strong interest in data analysis, data science, and machine learning, and I am actively building practical skills in these areas through coursework, personal projects, and online learning.
+            </p>
+            <p>
+              I work primarily with Python and am familiar with introductory data-handling concepts and basic machine-learning methods. Through projects such as an algorithm visualizer and an ongoing student intelligence platform concept, I am gaining hands-on experience in software development and applying analytical thinking to real problems.
+            </p>
+            <p>
+              I am seeking an entry-level Data Analyst or Data Science internship where I can contribute, learn from experienced practitioners, and continue growing as a data professional.
+            </p>
+          </div>
+          <div class="about__highlights">
+            <div class="highlight-card">
+              <div class="highlight-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <h3>CSE Background</h3>
+              <p>Undergraduate at BAUST with focus on core computer science fundamentals.</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              </div>
+              <h3>Data Focus</h3>
+              <p>Building skills in Python, data analysis, visualization, and foundational ML.</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3>Project Driven</h3>
+              <p>Developing practical applications and presenting work at university showcases.</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </div>
+              <h3>Continuous Learning</h3>
+              <p>Actively completing courses in Python, data science, and machine learning.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Expertise</span>
+          <h2 class="section__title">Technical Skills</h2>
+          <p class="section__subtitle">Honest proficiency labels based on current experience level</p>
+        </header>
+        <div class="skills__grid">
+          <article class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3 class="skill-card__title">Programming</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-name">Python</span>
+                <span class="skill-level">Intermediate Fundamentals</span>
+              </li>
+              <li>
+                <span class="skill-name">SQL</span>
+                <span class="skill-level">Currently Learning</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              </div>
+              <h3 class="skill-card__title">Data Analysis</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-name">NumPy</span>
+                <span class="skill-level">Beginner</span>
+              </li>
+              <li>
+                <span class="skill-name">Pandas</span>
+                <span class="skill-level">Beginner</span>
+              </li>
+              <li>
+                <span class="skill-name">Statistics &amp; Probability</span>
+                <span class="skill-level">Academic Learning</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93"/><path d="M8.5 10.5A4 4 0 0 0 12 18a4 4 0 0 0 3.5-7.5"/><path d="M12 22v-4"/><circle cx="12" cy="8" r="2"/></svg>
+              </div>
+              <h3 class="skill-card__title">Machine Learning</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-name">Linear Regression</span>
+                <span class="skill-level">Foundational Familiarity</span>
+              </li>
+              <li>
+                <span class="skill-name">Logistic Regression</span>
+                <span class="skill-level">Foundational Familiarity</span>
+              </li>
+              <li>
+                <span class="skill-name">Scikit-learn</span>
+                <span class="skill-level">Foundational Familiarity</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+              </div>
+              <h3 class="skill-card__title">Data Visualization</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-name">Matplotlib</span>
+                <span class="skill-level">Foundational Familiarity</span>
+              </li>
+              <li>
+                <span class="skill-name">Seaborn</span>
+                <span class="skill-level">Foundational Familiarity</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3 class="skill-card__title">Development Tools</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-name">VS Code</span>
+                <span class="skill-level">Daily Use</span>
+              </li>
+              <li>
+                <span class="skill-name">GitHub</span>
+                <span class="skill-level">Version Control</span>
+              </li>
+              <li>
+                <span class="skill-name">Tkinter</span>
+                <span class="skill-level">GUI Development</span>
+              </li>
+              <li>
+                <span class="skill-name">JSON</span>
+                <span class="skill-level">Data Handling</span>
+              </li>
+              <li>
+                <span class="skill-name">Microsoft Excel</span>
+                <span class="skill-level">Data Work</span>
+              </li>
+              <li>
+                <span class="skill-name">PowerPoint</span>
+                <span class="skill-level">Presentations</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Portfolio</span>
+          <h2 class="section__title">Featured Projects</h2>
+          <p class="section__subtitle">Practical applications developed during my academic journey</p>
+        </header>
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-project="uav">
+            <div class="project-card__image">
+              <img src="assets/images/universal-algorithm-visualizer.png" alt="Universal Algorithm Visualizer project screenshot placeholder" width="600" height="340">
+              <span class="project-card__status project-card__status--completed">Completed</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Universal Algorithm Visualizer</h3>
+              <div class="project-card__tags">
+                <span class="tag">Python</span>
+                <span class="tag">Tkinter</span>
+                <span class="tag">JSON</span>
+              </div>
+              <p class="project-card__description">
+                An educational desktop application that visualizes algorithm execution and helps learners understand execution flow, data structures, and time complexity.
+              </p>
+              <div class="project-card__achievement">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                Presented at university project-showcasing event
+              </div>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm project-details-btn" data-project="uav">View Details</button>
+                <a href="#" class="btn btn--outline btn--sm project-github-link" data-repo="uav" aria-label="GitHub repository (to be added)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-project="acadexa">
+            <div class="project-card__image">
+              <img src="assets/images/acadexa-ai.png" alt="Acadexa AI project screenshot placeholder" width="600" height="340">
+              <span class="project-card__status project-card__status--progress">In Progress</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Acadexa AI – Student Intelligence &amp; Career Decision Platform</h3>
+              <div class="project-card__tags">
+                <span class="tag">Python</span>
+                <span class="tag">Tkinter</span>
+                <span class="tag">JSON</span>
+              </div>
+              <p class="project-card__description">
+                A student-focused platform concept to organize academic information, identify learning needs, support study planning, and encourage career exploration. AI-related features are currently in development.
+              </p>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm project-details-btn" data-project="acadexa">View Details</button>
+                <a href="#" class="btn btn--outline btn--sm project-github-link" data-repo="acadexa" aria-label="GitHub repository (to be added)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section" id="education">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Academic</span>
+          <h2 class="section__title">Education</h2>
+        </header>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">Expected Graduation: 2028</span>
+              <h3 class="timeline__title">B.Sc. in Computer Science and Engineering</h3>
+              <p class="timeline__institution">Bangladesh Army University of Science and Technology (BAUST)</p>
+              <p class="timeline__location">Saidpur, Bangladesh</p>
+              <p class="timeline__status">Current Status: 3rd Year, 2nd Semester</p>
+              <div class="timeline__coursework">
+                <h4>Relevant Coursework</h4>
+                <ul>
+                  <li>Data Structures and Algorithms</li>
+                  <li>Database Management Systems</li>
+                  <li>Software Engineering</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications section" id="certifications">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Credentials</span>
+          <h2 class="section__title">Certifications &amp; Achievements</h2>
+        </header>
+        <div class="certs__grid">
+          <article class="cert-card">
+            <div class="cert-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Introduction to Data Science</h3>
+              <p class="cert-card__issuer">Simplilearn SkillUp</p>
+              <span class="cert-card__status cert-card__status--completed">Completed</span>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Introduction to Python Programming</h3>
+              <p class="cert-card__issuer">Bohubrihi</p>
+              <span class="cert-card__status cert-card__status--completed">Completed</span>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Data Science and Machine Learning with Python</h3>
+              <p class="cert-card__issuer">Mindluster</p>
+              <span class="cert-card__status cert-card__status--progress">In Progress</span>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">BAUST Project Showcase</h3>
+              <p class="cert-card__issuer">BAUST CSE Feast — Project Showcase</p>
+              <span class="cert-card__status cert-card__status--completed">Presented</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Interests & Availability -->
+    <section class="career section" id="career">
+      <div class="container">
+        <div class="career__grid">
+          <div class="career__interests">
+            <header class="section__header section__header--left">
+              <span class="section__label">Goals</span>
+              <h2 class="section__title">Career Interests</h2>
+            </header>
+            <p class="career__note">These represent roles I am actively seeking, not previous employment.</p>
+            <ul class="interest-list">
+              <li class="interest-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                Data Analyst
+              </li>
+              <li class="interest-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Data Science Intern
+              </li>
+              <li class="interest-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                Junior Data Analyst
+              </li>
+              <li class="interest-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93"/><path d="M8.5 10.5A4 4 0 0 0 12 18a4 4 0 0 0 3.5-7.5"/></svg>
+                Machine Learning Intern
+              </li>
+            </ul>
+          </div>
+          <div class="career__availability">
+            <header class="section__header section__header--left">
+              <span class="section__label">Availability</span>
+              <h2 class="section__title">Open To</h2>
+            </header>
+            <ul class="availability-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Remote Internship
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Part-Time Opportunities
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                Flexible Schedule
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
+                Project-Based Opportunities
+              </li>
+            </ul>
+            <div class="availability__hours">
+              <strong>Weekly availability:</strong> 5–8 hours per week
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Get In Touch</span>
+          <h2 class="section__title">Contact Me</h2>
+          <p class="section__subtitle">I am open to internship opportunities and collaborations. Feel free to reach out.</p>
+        </header>
+        <div class="contact__content">
+          <div class="contact__info">
+            <a href="mailto:ismailzahidnovo@gmail.com" class="contact__item">
+              <div class="contact__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <span class="contact__label">Email</span>
+                <span class="contact__value">ismailzahidnovo@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/ismail-zahid-532738304" target="_blank" rel="noopener noreferrer" class="contact__item">
+              <div class="contact__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <span class="contact__label">LinkedIn</span>
+                <span class="contact__value">linkedin.com/in/ismail-zahid-532738304</span>
+              </div>
+            </a>
+            <a href="https://github.com/ismail-novo" target="_blank" rel="noopener noreferrer" class="contact__item">
+              <div class="contact__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </div>
+              <div>
+                <span class="contact__label">GitHub</span>
+                <span class="contact__value">github.com/ismail-novo</span>
+              </div>
+            </a>
+            <div class="contact__item contact__item--static">
+              <div class="contact__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact__label">Location</span>
+                <span class="contact__value">Bangladesh</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact__actions">
+            <a href="mailto:ismailzahidnovo@gmail.com" class="btn btn--primary btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Email Me
+            </a>
+            <a href="https://linkedin.com/in/ismail-zahid-532738304" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/ismail-novo" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__brand">ISZ — Shaikh Ismail Zahid</p>
+      <p class="footer__copy">&copy; <span id="current-year"></span> Shaikh Ismail Zahid. All rights reserved.</p>
+      <p class="footer__note">Built with HTML, CSS &amp; Vanilla JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Project Modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__content">
+      <button class="modal__close" data-close-modal aria-label="Close modal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="modal__body" id="modal-body">
+        <!-- Content injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
