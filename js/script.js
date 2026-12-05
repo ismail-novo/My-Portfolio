@@ -34,13 +34,13 @@
     },
     acadexa: {
       title: "Acadexa AI – Student Intelligence & Career Decision Platform",
-      status: "In Progress",
-      statusClass: "project-card__status--progress",
+      status: "Completed",
+      statusClass: "project-card__status--completed",
       tags: ["Python", "Tkinter", "JSON"],
       description:
-        "Developing a student-focused platform concept designed to organize academic information, identify learning needs, support study planning, and encourage career exploration. The project aims to help students structure their academic journey and explore potential career paths.",
+        "A student-focused desktop platform designed to organize academic information, identify learning needs, support study planning, and encourage career exploration. Built with Python, Tkinter, and JSON.",
       achievement: null,
-      note: "AI-related capabilities are currently in development and should not be considered production-ready. This is an evolving concept and educational project.",
+      note: null,
       github: null, // Placeholder — replace with actual URL
     },
   };
