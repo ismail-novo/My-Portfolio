@@ -30,7 +30,7 @@
       achievement:
         "Presented the project at a university project-showcasing event (BAUST CSE Feast).",
       note: null,
-      github: null, // Placeholder — replace with actual URL
+      github: "https://github.com/ismail-novo/Universal-Algorithm-Visualizer",
     },
     acadexa: {
       title: "Acadexa AI – Student Intelligence & Career Decision Platform",
@@ -41,7 +41,8 @@
         "A student-focused desktop platform designed to organize academic information, identify learning needs, support study planning, and encourage career exploration. Built with Python, Tkinter, and JSON.",
       achievement: null,
       note: null,
-      github: null, // Placeholder — replace with actual URL
+      github:
+        "https://github.com/ismail-novo/Acedexa-AI-Academic-Career-Excellence-Platform.",
     },
   };
 
@@ -267,13 +268,25 @@
     el.addEventListener("click", closeModal);
   });
 
-  /* ---------- GitHub Link Placeholders ---------- */
+  /* ---------- Project GitHub Links ---------- */
   document.querySelectorAll(".project-github-link").forEach((link) => {
+    const project = projects[link.getAttribute("data-repo")];
+
+    if (project?.github) {
+      link.href = project.github;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.setAttribute(
+        "aria-label",
+        `Open ${project.title} repository on GitHub in a new tab`
+      );
+      return;
+    }
+
     link.addEventListener("click", (e) => {
       e.preventDefault();
-      // Placeholder — when real URLs are set, remove this and use actual hrefs
       alert(
-        "GitHub repository link has not been configured yet.\n\nTo add it: update the href attribute in index.html or the projects object in script.js."
+        "This project's GitHub repository link has not been added yet. Add its URL to the project in js/script.js."
       );
     });
   });
