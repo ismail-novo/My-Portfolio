@@ -46,8 +46,8 @@
     },
     "acadexa-flutter": {
       title: "Acadexa AI – Personalized Student Intelligence Platform",
-      status: "In Progress",
-      statusClass: "project-card__status--progress",
+      status: "Completed",
+      statusClass: "project-card__status--completed",
       tags: ["Flutter", "Dart", "Riverpod", "Firebase Auth", "PHP", "Laravel"],
       description:
         "A full-stack student intelligence platform that helps students monitor academic performance, track subject-wise skills, visualize quiz progress, and identify areas for improvement through an interactive dashboard.",
