@@ -53,6 +53,8 @@
         "A full-stack student intelligence platform that helps students monitor academic performance, track subject-wise skills, visualize quiz progress, and identify areas for improvement through an interactive dashboard.",
       achievement: "Presented at BAUST CSE Feast.",
       note: null,
+      github:
+        "https://github.com/ismail-novo/AcedexaAI--Academic-and-Career-Intelligence-Platform-Flutter-",
     },
   };
 
