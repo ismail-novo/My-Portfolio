@@ -33,7 +33,7 @@
       github: "https://github.com/ismail-novo/Universal-Algorithm-Visualizer",
     },
     acadexa: {
-      title: "Acadexa AI – Student Intelligence & Career Decision Platform",
+      title: "Acadexa AI – Academic & Career Excellence Platform",
       status: "Completed",
       statusClass: "project-card__status--completed",
       tags: ["Python", "Tkinter", "JSON"],
@@ -43,6 +43,16 @@
       note: null,
       github:
         "https://github.com/ismail-novo/Acedexa-AI-Academic-Career-Excellence-Platform.",
+    },
+    "acadexa-flutter": {
+      title: "Acadexa AI – Personalized Student Intelligence Platform",
+      status: "In Progress",
+      statusClass: "project-card__status--progress",
+      tags: ["Flutter", "Dart", "Riverpod", "Firebase Auth", "PHP", "Laravel"],
+      description:
+        "A full-stack student intelligence platform that helps students monitor academic performance, track subject-wise skills, visualize quiz progress, and identify areas for improvement through an interactive dashboard.",
+      achievement: "Presented at BAUST CSE Feast.",
+      note: null,
     },
   };
 

@@ -744,12 +744,18 @@ button {
   white-space: nowrap;
 }
 
-/* ---------- Projects Section (FIXED: side by side on PC) ---------- */
+/* ---------- Projects Section ---------- */
 .projects__grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.75rem;
   align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
