@@ -32,8 +32,8 @@ portfolio/
 │   ├── certificates/          # Add certificate images here
 │   └── icons/                 # Optional custom icons
 ├── documents/
-│   ├── Shaikh Ismail Zahid Resume(2).pdf  # CV linked from the homepage
-│   └── resume.pdf
+│   ├── Shaikh Ismail Zahid Resume(2).pdf  # Data Analytics / Excel CV
+│   └── resume.pdf                         # Data Analyst / Data Science CV
 └── README.md
 ```
 
@@ -87,12 +87,13 @@ assets/images/Picture Portfolio.jpg
 ```
 Update the corresponding image `src` in `index.html` when replacing a screenshot.
 
-### 3. Resume PDF
-The homepage CV download links to:
+### 3. Resume PDFs
+The homepage offers two role-specific CV downloads:
 ```
-documents/Shaikh Ismail Zahid Resume(2).pdf
+documents/Shaikh Ismail Zahid Resume(2).pdf  # Data Analyst, Excel & Google Sheets, Data Cleaning
+documents/resume.pdf                         # Aspiring Data Analyst, Data Science Intern
 ```
-Replace this PDF to update the downloadable CV, or change the `href` on the `#cv` section in `index.html` to use another file.
+Replace either PDF to update that version, or change its `href` in the `#cv` section of `index.html`.
 
 ### 4. Certificate Images (optional)
 Add images to `assets/certificates/` and link them in the Certifications section of `index.html` if desired.
