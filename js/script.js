@@ -20,6 +20,17 @@
 
   /* ---------- Project Data ---------- */
   const projects = {
+    "excel-sales": {
+      title: "Excel Sales Data Cleaning & Dashboard",
+      status: "Completed",
+      statusClass: "project-card__status--completed",
+      tags: ["Microsoft Excel", "Data Cleaning", "Dashboard"],
+      description:
+        "Cleaned and standardized a retail sales dataset, organized raw and cleaned data with a cleaning audit log, and built a sales performance dashboard.",
+      achievement: null,
+      note: null,
+      github: null,
+    },
     uav: {
       title: "Universal Algorithm Visualizer",
       status: "Completed",

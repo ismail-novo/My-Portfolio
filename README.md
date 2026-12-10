@@ -24,13 +24,16 @@ portfolio/
 │   └── script.js              # Navigation, theme, modals, animations
 ├── assets/
 │   ├── images/
-│   │   ├── profile-placeholder.png
+│   │   ├── profile.jpg
+│   │   ├── Excel Project.png
 │   │   ├── universal-algorithm-visualizer.png
-│   │   └── acadexa-ai.png
+│   │   ├── acadexa-ai.png
+│   │   └── Picture Portfolio.jpg
 │   ├── certificates/          # Add certificate images here
 │   └── icons/                 # Optional custom icons
 ├── documents/
-│   └── resume.pdf             # Placeholder — replace with real resume
+│   ├── Shaikh Ismail Zahid Resume(2).pdf  # CV linked from the homepage
+│   └── resume.pdf
 └── README.md
 ```
 
@@ -42,6 +45,9 @@ portfolio/
 - Dark / Light theme toggle (persisted in localStorage)
 - Sticky navigation with active section highlighting
 - Mobile hamburger menu
+- Separate Data Analytics and Data Science & Machine Learning portfolio tracks
+- Excel Sales Data Cleaning project with its dashboard screenshot
+- Homepage CV download section
 - Smooth scrolling
 - Scroll-triggered reveal animations (IntersectionObserver)
 - Project detail modals
@@ -64,31 +70,29 @@ No build step or package manager is required.
 
 ---
 
-## Replace Placeholder Assets
+## Update Portfolio Assets
 
 ### 1. Profile Photo
-Replace:
-```
-assets/images/profile-placeholder.png
-```
-with your professional photo (recommended: square, at least 640×640 px, optimized JPG/PNG/WebP).
+The homepage currently uses `assets/images/profile.jpg`.
 
-Keep the same filename, or update the `src` in the hero section of `index.html`.
+To update the profile photo, replace that file with your professional photo (recommended: square, at least 640×640 px, optimized JPG/PNG/WebP).
 
 ### 2. Project Screenshots
-Replace:
+Current project screenshots:
 ```
+assets/images/Excel Project.png
 assets/images/universal-algorithm-visualizer.png
 assets/images/acadexa-ai.png
+assets/images/Picture Portfolio.jpg
 ```
-with actual screenshots (recommended: 16:9 ratio, ~1200×675 px).
+Update the corresponding image `src` in `index.html` when replacing a screenshot.
 
 ### 3. Resume PDF
-Replace:
+The homepage CV download links to:
 ```
-documents/resume.pdf
+documents/Shaikh Ismail Zahid Resume(2).pdf
 ```
-with your real resume. The “Download Resume” button already points to this file.
+Replace this PDF to update the downloadable CV, or change the `href` on the `#cv` section in `index.html` to use another file.
 
 ### 4. Certificate Images (optional)
 Add images to `assets/certificates/` and link them in the Certifications section of `index.html` if desired.

@@ -87,7 +87,9 @@
           <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
           <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
           <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#data-analytics" class="nav__link">Analytics</a></li>
+          <li class="nav__item"><a href="#data-science-ml" class="nav__link">Data Science &amp; ML</a></li>
+          <li class="nav__item"><a href="#cv" class="nav__link">CV</a></li>
           <li class="nav__item"><a href="#education" class="nav__link">Education</a></li>
           <li class="nav__item"><a href="#certifications" class="nav__link">Certifications</a></li>
           <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
@@ -121,7 +123,7 @@
           <h1 class="hero__title">
             <span class="hero__name">Shaikh Ismail Zahid</span>
           </h1>
-          <p class="hero__subtitle">Aspiring Data Analyst | Data Science Intern</p>
+          <p class="hero__subtitle">Data Analytics | Data Science &amp; Machine Learning</p>
           <p class="hero__tagline">Computer Science &amp; Engineering Undergraduate at BAUST</p>
           <p class="hero__description">
             I enjoy learning how data, programming, and analytical thinking can solve real-world problems. I am currently developing my skills in Python, SQL, data analysis, and machine learning.
@@ -130,9 +132,9 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
             Bangladesh
           </div>
-          <div class="hero__buttons">
-            <a href="#projects" class="btn btn--primary">Explore My Projects</a>
-            <a href="documents/resume.pdf" class="btn btn--secondary" download>Download Resume</a>
+          <div class="hero__buttons hero__tracks">
+            <a href="#data-analytics" class="btn btn--primary">Explore Data Analytics Portfolio</a>
+            <a href="#data-science-ml" class="btn btn--secondary">Explore Data Science &amp; ML Portfolio</a>
             <a href="#contact" class="btn btn--outline">Contact Me</a>
           </div>
         </div>
@@ -331,15 +333,52 @@
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Dual-track project portfolio -->
     <section class="projects section" id="projects">
       <div class="container">
         <header class="section__header">
           <span class="section__label">Portfolio</span>
-          <h2 class="section__title">Featured Projects</h2>
-          <p class="section__subtitle">Practical applications developed during my academic journey</p>
+          <h2 class="section__title">Two Career Tracks, One Portfolio</h2>
+          <p class="section__subtitle">Explore my practical work in analytics and software-led data science.</p>
         </header>
-        <div class="projects__grid">
+        <section class="track-section" id="data-analytics" aria-labelledby="analytics-title">
+          <header class="track-section__header">
+            <span class="section__label">Data Analytics</span>
+            <h3 class="track-section__title" id="analytics-title">Cleaning data and turning it into useful insight</h3>
+          </header>
+          <div class="projects__grid projects__grid--analytics">
+            <article class="project-card" data-project="excel-sales">
+              <div class="project-card__image">
+                <img src="assets/images/Excel%20Project.png" alt="Excel sales performance and data analytics dashboard, with cleaned sales data and audit log worksheets" width="600" height="340" loading="lazy" decoding="async">
+                <span class="project-card__status project-card__status--completed">Completed</span>
+              </div>
+              <div class="project-card__body">
+                <h4 class="project-card__title">Excel Sales Data Cleaning &amp; Dashboard</h4>
+                <div class="project-card__tags">
+                  <span class="tag">Microsoft Excel</span>
+                  <span class="tag">Data Cleaning</span>
+                  <span class="tag">Dashboard</span>
+                </div>
+                <p class="project-card__description">Cleaned and standardized a retail sales dataset, organized raw and cleaned data with a cleaning audit log, and built a sales performance dashboard.</p>
+                <div class="project-card__actions">
+                  <button class="btn btn--primary btn--sm project-details-btn" data-project="excel-sales">View Details</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="track-section" id="data-science-ml" aria-labelledby="data-science-title">
+          <header class="track-section__header">
+            <span class="section__label">Data Science &amp; Machine Learning</span>
+            <h3 class="track-section__title" id="data-science-title">Building with code, data, and analytical thinking</h3>
+          </header>
+          <div class="project-status-key" aria-label="Project status key">
+            <span class="project-card__status project-card__status--completed">Completed</span>
+            <span class="project-card__status project-card__status--progress">In Progress</span>
+            <span class="project-card__status project-card__status--planned">Planned</span>
+          </div>
+          <div class="projects__grid">
           <!-- Project 1 -->
           <article class="project-card" data-project="uav">
             <div class="project-card__image">
@@ -432,6 +471,22 @@
               </div>
             </div>
           </article>
+        </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="cv section" id="cv">
+      <div class="container">
+        <div class="cv__card">
+          <div>
+            <span class="section__label">Curriculum Vitae</span>
+            <h2 class="cv__title">A closer look at my background</h2>
+            <p class="cv__description">Download my CV for details on my education, skills, projects, and certifications.</p>
+          </div>
+          <a href="documents/Shaikh%20Ismail%20Zahid%20Resume(2).pdf" class="btn btn--primary btn--lg" download>
+            Download my CV <span class="visually-hidden">(PDF)</span>
+          </a>
         </div>
       </div>
     </section>
