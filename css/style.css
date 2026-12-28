@@ -349,14 +349,21 @@ button {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  position: relative;
+  z-index: 300;
 }
 
 .theme-toggle {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  position: relative;
+  z-index: 301;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  pointer-events: auto;
   border-radius: var(--radius-sm);
   color: var(--text-secondary);
   transition: color var(--transition), background var(--transition);
@@ -385,8 +392,13 @@ button {
   display: none;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  position: relative;
+  z-index: 301;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  pointer-events: auto;
   color: var(--text-primary);
   border-radius: var(--radius-sm);
 }

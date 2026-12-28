@@ -18,6 +18,27 @@
   const modalBody = document.getElementById("modal-body");
   const currentYearEl = document.getElementById("current-year");
 
+  // Temporary touch diagnostics. Safe to remove after device verification.
+  window.__portfolioTouchDiagnostics = {
+    themeAttached: Boolean(themeToggle),
+    menuAttached: Boolean(navToggle),
+    themeEvents: [],
+    menuEvents: [],
+  };
+
+  function recordControlEvent(control, event) {
+    const target =
+      control === "theme"
+        ? window.__portfolioTouchDiagnostics.themeEvents
+        : window.__portfolioTouchDiagnostics.menuEvents;
+    target.push({
+      event: event.type,
+      timestamp: Date.now(),
+      pointerType: event.pointerType || null,
+    });
+    if (target.length > 20) target.shift();
+  }
+
   /* ---------- Project Data ---------- */
   const projects = {
     "excel-sales": {
@@ -95,6 +116,11 @@
   setTheme(getPreferredTheme());
 
   if (themeToggle) {
+    ["pointerdown", "touchstart", "click"].forEach((eventName) => {
+      themeToggle.addEventListener(eventName, (event) =>
+        recordControlEvent("theme", event)
+      );
+    });
     themeToggle.addEventListener("click", function (e) {
       e.preventDefault();
       e.stopPropagation();
@@ -118,6 +144,11 @@
   }
 
   if (navToggle) {
+    ["pointerdown", "touchstart", "click"].forEach((eventName) => {
+      navToggle.addEventListener(eventName, (event) =>
+        recordControlEvent("menu", event)
+      );
+    });
     navToggle.addEventListener("click", function (e) {
       e.preventDefault();
       e.stopPropagation();
